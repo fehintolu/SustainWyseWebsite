@@ -56,8 +56,8 @@ export default function AIEngine() {
           
           <div>
             <img 
-              src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
-              alt="AI and machine learning technology visualization" 
+              src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+              alt="Abstract digital technology network visualization representing AI systems" 
               className="rounded-xl shadow-xl w-full h-auto" 
             />
           </div>

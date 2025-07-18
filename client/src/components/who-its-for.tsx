@@ -1,28 +1,30 @@
+import { Rocket, Globe, DollarSign, Sprout } from "lucide-react";
+
 export default function WhoItsFor() {
   const personas = [
     {
-      image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300",
-      alt: "Diverse startup team collaborating",
+      icon: Rocket,
       title: "Startups scaling sustainably",
-      description: "Growing companies that need credible ESG tracking"
+      description: "Growing companies that need credible ESG tracking",
+      bgColor: "bg-primary"
     },
     {
-      image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300",
-      alt: "African business professional",
+      icon: Globe,
       title: "African & emerging market founders",
-      description: "Entrepreneurs building the future in high-growth markets"
+      description: "Entrepreneurs building the future in high-growth markets",
+      bgColor: "bg-secondary"
     },
     {
-      image: "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300",
-      alt: "Professional investors in meeting",
+      icon: DollarSign,
       title: "VCs, grant funders, and accelerators",
-      description: "Investors who need verified sustainability data"
+      description: "Investors who need verified sustainability data",
+      bgColor: "bg-accent"
     },
     {
-      image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300",
-      alt: "Climate technology innovation",
+      icon: Sprout,
       title: "Impact ventures",
-      description: "Climate, fintech, health, agtech & social impact companies"
+      description: "Climate, fintech, health, agtech & social impact companies",
+      bgColor: "bg-primary"
     }
   ];
 
@@ -35,17 +37,18 @@ export default function WhoItsFor() {
         </div>
         
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {personas.map((persona, index) => (
-            <div key={index} className="text-center">
-              <img 
-                src={persona.image}
-                alt={persona.alt}
-                className="w-32 h-32 rounded-full mx-auto mb-4 object-cover shadow-lg" 
-              />
-              <h3 className="text-lg font-semibold mb-2">{persona.title}</h3>
-              <p className="text-neutral-600">{persona.description}</p>
-            </div>
-          ))}
+          {personas.map((persona, index) => {
+            const IconComponent = persona.icon;
+            return (
+              <div key={index} className="text-center">
+                <div className={`w-20 h-20 ${persona.bgColor} rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg`}>
+                  <IconComponent className="text-white w-10 h-10" />
+                </div>
+                <h3 className="text-lg font-semibold mb-2">{persona.title}</h3>
+                <p className="text-neutral-600">{persona.description}</p>
+              </div>
+            );
+          })}
         </div>
       </div>
     </section>
