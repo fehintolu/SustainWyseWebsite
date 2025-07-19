@@ -29,16 +29,14 @@ export default function Hero() {
               </Button>
               <Button 
                 size="lg"
-                variant="outline"
-                className="border-2 border-white text-white hover:bg-white hover:text-primary font-semibold"
+                className="bg-secondary text-white hover:bg-secondary/90 font-semibold"
                 onClick={() => scrollToSection("verified")}
               >
                 Get Verified
               </Button>
               <Button 
                 size="lg"
-                variant="outline"
-                className="border-2 border-white text-white hover:bg-white hover:text-primary font-semibold"
+                className="bg-accent text-white hover:bg-accent/90 font-semibold"
                 onClick={() => scrollToSection("demo")}
               >
                 Book a Demo
